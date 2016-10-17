@@ -1,0 +1,5 @@
+Read:
+
+    FV
+
+Returns: firmware
