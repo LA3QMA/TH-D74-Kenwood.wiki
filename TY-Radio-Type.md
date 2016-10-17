@@ -1,0 +1,5 @@
+Read:
+
+    TY
+
+Returns: radiotype
