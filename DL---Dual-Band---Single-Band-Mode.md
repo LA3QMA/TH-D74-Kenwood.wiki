@@ -1,6 +1,3 @@
-Function: Dual Band Mode/Single Band Mode
-Command: DL
-
 set dual band:
 
     DL 0
