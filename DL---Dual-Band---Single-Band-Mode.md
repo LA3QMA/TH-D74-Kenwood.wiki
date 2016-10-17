@@ -1,9 +1,9 @@
-set dual band:
+Set dual band:
 
     DL 0
 
 
-set single band:
+Set single band:
 
     DL 1
 
